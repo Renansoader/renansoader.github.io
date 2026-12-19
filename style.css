@@ -117,3 +117,19 @@ code { font-family: var(--mono); font-size: .89em; }
   .archive-list, .skill-list > div { grid-template-columns: minmax(0, 1fr); }
   .figure-bar { font-size: .65rem; }
 }
+
+.case-card { margin-top: 0; border-bottom: 1px solid var(--line); }
+.case-card summary { width: 100%; justify-content: space-between; padding: 1.25rem 0; color: var(--white); }
+.case-card summary:hover, .archive summary:hover { color: var(--green); }
+.case-card summary:focus-visible, .archive summary:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+.case-card summary .project-tools { display: block; }
+.case-card summary h3 { font-size: clamp(1.1rem, 2.2vw, 1.45rem); }
+.case-card summary .disclosure { flex: none; }
+.case-body { padding-bottom: 1.4rem; color: var(--muted); }
+.case-body > p { max-width: 74ch; margin: 0 0 .75rem; }
+.case-visual { max-width: 74ch; margin: 1.15rem 0; padding: .9rem; }
+.case-visual ol { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin: 0; padding: 0; }
+.case-visual li { padding: .45rem .65rem; border: 1px solid var(--line); color: var(--white); font: 500 .78rem/1.4 var(--mono); }
+.case-visual figcaption { margin-top: .65rem; font-size: .81rem; }
+.case-links { display: flex; flex-wrap: wrap; gap: .45rem 1.15rem; }
+.network-practices { margin-top: .5rem; }

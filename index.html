@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261219">
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -19,7 +19,7 @@
       <nav aria-label="Navegação principal">
         <a href="#sobre">Sobre</a><a href="#laboratorios">Projetos</a><a href="#ferramentas">Ferramentas</a><a href="#certificados">Certificados</a><a href="#contato">Contato</a>
       </nav>
-      <a class="header-cv" href="curriculo.pdf" download>Currículo PDF<span class="arrow download" aria-hidden="true"></span></a>
+      <a class="header-cv" href="curriculo.pdf?v=20261216" download>Currículo PDF<span class="arrow download" aria-hidden="true"></span></a>
     </div>
   </header>
 
@@ -30,7 +30,7 @@
         <p>Estudante de Análise e Desenvolvimento de Sistemas em Recife. Minha prática passa pela configuração de redes, pelo diagnóstico de serviços Linux e pelo estudo de testes de segurança.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#laboratorios">Ver laboratórios<span class="arrow" aria-hidden="true"></span></a>
-          <a class="button button-secondary" href="curriculo.pdf" download>Baixar currículo<span class="arrow download" aria-hidden="true"></span></a>
+          <a class="button button-secondary" href="curriculo.pdf?v=20261216" download>Baixar currículo<span class="arrow download" aria-hidden="true"></span></a>
         </div>
       </div>
 
@@ -85,15 +85,43 @@
         <div><p class="project-tools">Redes / IFPE</p><h3>Laboratórios de redes de computadores</h3></div>
         <p>Simulação e análise de tráfego no IFPE e diagnóstico de uma transferência em rede local.<br><a class="text-link" href="#redes">Ver práticas de redes<span class="arrow" aria-hidden="true"></span></a></p>
       </article>
-      <article class="project-row">
-        <div><p class="project-tools">Pesquisa / ESP32</p><h3>Firmware para próteses mioelétricas</h3></div>
-        <p>Atuação como bolsista na equipe de firmware. Desenvolvi um sketch de diagnóstico para a comunicação I²C no ESP32.</p>
-      </article>
+      <details class="archive case-card" id="iabadie">
+        <summary><div><span class="project-tools">LES IFPE / Python</span><h3>IAbadie</h3></div><span aria-hidden="true" class="disclosure"></span></summary>
+        <div class="case-body">
+          <p>O IAbadie ajuda estudantes de ADS do IFPE a consultar perguntas frequentes do curso. A interface em Streamlit recebe a pergunta, o Sentence Transformers gera uma representação vetorial e o FAISS localiza o trecho mais próximo no FAQ. O projeto permite reformular a resposta com o Ollama e consultar o trecho original.</p>
+          <p>Na equipe da LES IFPE, refatorei a normalização dos vetores para usar o scikit-learn, incluí um arquivo de dependências para facilitar a instalação e propus novas entradas para o FAQ.</p>
+          <figure class="case-visual artifact">
+            <ol><li>Pergunta no Streamlit</li><li>Busca semântica com FAISS</li><li>Resposta com a fonte do FAQ</li></ol>
+            <figcaption>Fluxo de consulta do IAbadie.</figcaption>
+          </figure>
+          <div class="case-links"><a class="text-link" href="https://github.com/lesifpe/iabadie">Repositório</a><a class="text-link" href="https://github.com/lesifpe/iabadie/pull/17">Refatoração da normalização</a><a class="text-link" href="https://github.com/lesifpe/iabadie/pull/18">Dependências do projeto</a><a class="text-link" href="https://github.com/lesifpe/iabadie/pull/22">Proposta para o FAQ</a></div>
+        </div>
+      </details>
 
-      <details class="archive" open>
+      <details class="archive case-card" id="firmware-compet">
+        <summary><div><span class="project-tools">COMPET / IFPE / ESP32</span><h3>Firmware para próteses mioelétricas</h3></div><span aria-hidden="true" class="disclosure"></span></summary>
+        <div class="case-body">
+          <p>Sou bolsista na equipe de firmware de um projeto de pesquisa do IFPE sobre próteses mioelétricas de baixo custo. Minha atuação é na captação de sinais com o ESP32.</p>
+          <p>Desenvolvi um diagnóstico para a comunicação I²C e preparei em C, com ESP-IDF, um protótipo para registrar leituras do ADS1015 e falhas de comunicação pela porta serial. Fiz oito simulações no computador. A validação em bancada ficou pendente. Em uma etapa posterior, a equipe passou a estudar a comunicação via SPI.</p>
+          <figure class="case-visual artifact">
+            <ol><li>Conversor ADS1015</li><li>ESP32 via I²C</li><li>Monitor serial</li></ol>
+            <figcaption>Fluxo previsto no primeiro protótipo de aquisição.</figcaption>
+          </figure>
+        </div>
+      </details>
+
+      <details class="archive case-card" id="cybersecurity-study-app">
+        <summary><div><span class="project-tools">Projeto pessoal / Python / SQLite</span><h3>Cyber · App de estudo de cibersegurança</h3></div><span aria-hidden="true" class="disclosure"></span></summary>
+        <div class="case-body">
+          <p>Desenvolvi um aplicativo de mesa que funciona offline para estudar cibersegurança. A trilha reúne 41 módulos em seis níveis, com blocos de teoria e questões comentadas.</p>
+          <p>A interface usa CustomTkinter, o conteúdo fica em JSON e o SQLite registra o progresso localmente. A aplicação alterna leitura, questões novas e revisões espaçadas.</p>
+          <a class="text-link" href="https://github.com/Renansoader/cybersecurity-app">Ver código e documentação<span class="arrow" aria-hidden="true"></span></a>
+        </div>
+      </details>
+
+      <details class="archive">
         <summary>Outros projetos<span aria-hidden="true" class="disclosure"></span></summary>
         <div class="archive-list">
-          <div><h3>IAbadie</h3><p>Busca semântica em perguntas frequentes de ADS, desenvolvida na LES IFPE com Python, FAISS e Streamlit.</p></div>
           <div><h3><a href="https://github.com/Renansoader/so-dev-survey-analysis">Stack Overflow Developer Survey</a></h3><p>Análise exploratória de dados sobre carreira e tecnologia com Python, pandas e SQLite.</p></div>
         </div>
       </details>
@@ -104,55 +132,60 @@
         <h2 id="titulo-redes">Laboratórios de redes</h2>
       </div>
 
-      <article class="project-row" id="pratica-01">
-        <div>
-          <p class="project-tools">01 · Cisco Packet Tracer</p>
-          <h3>Rede Ethernet e simulação ARP/ICMP</h3>
+      <details class="archive" id="praticas-redes">
+        <summary>Ver as sete práticas<span aria-hidden="true" class="disclosure"></span></summary>
+        <div class="network-practices">
+          <article class="project-row" id="pratica-01">
+            <div>
+              <p class="project-tools">01 · Cisco Packet Tracer</p>
+              <h3>Rede Ethernet e simulação ARP/ICMP</h3>
+            </div>
+            <p>Montei uma topologia simples e acompanhei os eventos ARP e ICMP no modo Simulation para identificar como os PCs resolvem endereços e verificam a conectividade.</p>
+          </article>
+          <article class="project-row" id="pratica-04">
+            <div>
+              <p class="project-tools">04 · Wireshark</p>
+              <h3>Captura e análise de HTTP</h3>
+            </div>
+            <p>Capturei e filtrei o tráfego no Wireshark. Acompanhei um fluxo HTTP e identifiquei a requisição do cliente e a resposta do servidor no conteúdo capturado.</p>
+          </article>
+          <article class="project-row" id="pratica-07">
+            <div>
+              <p class="project-tools">07 · Cisco Packet Tracer</p>
+              <h3>Configuração IPv4 e roteamento</h3>
+            </div>
+            <p>Montei duas sub-redes e testei a comunicação antes e depois de configurar o roteador e os gateways. No teste final, os quatro pacotes ICMP receberam resposta.</p>
+          </article>
+          <article class="project-row" id="pratica-10">
+            <div>
+              <p class="project-tools">10 · GNS3 / TCP / Wireshark</p>
+              <h3>Transferência de arquivo por sockets TCP</h3>
+            </div>
+            <p>Executei cliente e servidor em C no GNS3, transferi um arquivo de texto e conferi no Wireshark o estabelecimento da sessão TCP e a troca de dados.</p>
+          </article>
+          <article class="project-row" id="pratica-11">
+            <div>
+              <p class="project-tools">11 · GNS3 / Apache / Wireshark</p>
+              <h3>Publicação de página e análise de HTTP</h3>
+            </div>
+            <p>Configurei um VirtualHost no Apache para publicar uma página na porta 8080. Acessei a página no Windows e confirmei no Wireshark o GET, o status 200 e o conteúdo HTML.</p>
+          </article>
+          <article class="project-row" id="pratica-12">
+            <div>
+              <p class="project-tools">12 · GNS3 / Spring Boot / Bruno</p>
+              <h3>Página dinâmica e API REST</h3>
+            </div>
+            <p>Executei o Petclinic e uma API REST no GNS3. No Bruno, cadastrei um registro de teste com POST (201) e confirmei a consulta com GET (200). No Wireshark, comparei as respostas text/html e application/json na porta 8080.</p>
+          </article>
+          <article class="project-row" id="loq-e-msi">
+            <div>
+              <p class="project-tools">Extra · Windows / Rede local</p>
+              <h3>Transferência de arquivo entre LOQ-e e MSI</h3>
+            </div>
+            <p>Testei a conectividade entre dois notebooks Windows e medi 6 ms de latência média por ICMP. Depois de uma falha de autenticação no compartilhamento SMB, transferi um arquivo de teste por HTTP e confirmei a cópia no MSI.</p>
+          </article>
         </div>
-        <p>Montei uma topologia simples e acompanhei os eventos ARP e ICMP no modo Simulation para identificar como os PCs resolvem endereços e verificam a conectividade.</p>
-      </article>
-      <article class="project-row" id="pratica-04">
-        <div>
-          <p class="project-tools">04 · Wireshark</p>
-          <h3>Captura e análise de HTTP</h3>
-        </div>
-        <p>Capturei e filtrei o tráfego no Wireshark. Acompanhei um fluxo HTTP e identifiquei a requisição do cliente e a resposta do servidor no conteúdo capturado.</p>
-      </article>
-      <article class="project-row" id="pratica-07">
-        <div>
-          <p class="project-tools">07 · Cisco Packet Tracer</p>
-          <h3>Configuração IPv4 e roteamento</h3>
-        </div>
-        <p>Montei duas sub-redes e testei a comunicação antes e depois de configurar o roteador e os gateways. No teste final, os quatro pacotes ICMP receberam resposta.</p>
-      </article>
-      <article class="project-row" id="pratica-10">
-        <div>
-          <p class="project-tools">10 · GNS3 / TCP / Wireshark</p>
-          <h3>Transferência de arquivo por sockets TCP</h3>
-        </div>
-        <p>Executei cliente e servidor em C no GNS3, transferi um arquivo de texto e conferi no Wireshark o estabelecimento da sessão TCP e a troca de dados.</p>
-      </article>
-      <article class="project-row" id="pratica-11">
-        <div>
-          <p class="project-tools">11 · GNS3 / Apache / Wireshark</p>
-          <h3>Publicação de página e análise de HTTP</h3>
-        </div>
-        <p>Configurei um VirtualHost no Apache para publicar uma página na porta 8080. Acessei a página no Windows e confirmei no Wireshark o GET, o status 200 e o conteúdo HTML.</p>
-      </article>
-      <article class="project-row" id="pratica-12">
-        <div>
-          <p class="project-tools">12 · GNS3 / Spring Boot / Bruno</p>
-          <h3>Página dinâmica e API REST</h3>
-        </div>
-        <p>Executei o Petclinic e uma API REST no GNS3. No Bruno, cadastrei um registro de teste com POST (201) e confirmei a consulta com GET (200). No Wireshark, comparei as respostas text/html e application/json na porta 8080.</p>
-      </article>
-      <article class="project-row" id="loq-e-msi">
-        <div>
-          <p class="project-tools">Extra · Windows / Rede local</p>
-          <h3>Transferência de arquivo entre LOQ-e e MSI</h3>
-        </div>
-        <p>Testei a conectividade entre dois notebooks Windows e medi 6 ms de latência média por ICMP. Depois de uma falha de autenticação no compartilhamento SMB, transferi um arquivo de teste por HTTP e confirmei a cópia no MSI.</p>
-      </article>
+      </details>
     </section>
 
     <section id="ferramentas" class="section toolkit" aria-labelledby="titulo-ferramentas">
@@ -179,7 +212,6 @@
           <div><dt>Prompt Engineering for Generative AI: Build Better AI Prompts</dt><dd>IBM via Coursera · nov/2026<br><a class="text-link" href="https://coursera.org/verify/UL9GC1JL0VHX" aria-label="Verificar certificado de Prompt Engineering for Generative AI: Build Better AI Prompts">Verificar certificado<span class="arrow" aria-hidden="true"></span></a></dd></div>
           <div><dt>Inteligência Artificial e Computacional</dt><dd>FIAP · Nano Course · 80 h · set/2026</dd></div>
           <div><dt>IA Express</dt><dd>Simplifica Treinamentos</dd></div>
-          <div><dt>Photoshop CS6</dt><dd>Curso complementar</dd></div>
           <div><dt>Inglês C2</dt><dd>EF SET · resultado geral de 80/100 · dez/2026<br><a class="text-link" href="https://cert.efset.org/cFiEHy" aria-label="Verificar certificado de Inglês C2">Verificar certificado<span class="arrow" aria-hidden="true"></span></a></dd></div>
         </dl>
       </div>
@@ -196,5 +228,18 @@
       </div>
     </div>
   </footer>
+  <script>
+    function openLinkedPractice() {
+      const target = document.getElementById(location.hash.slice(1));
+      const group = target?.closest('details');
+      if (group && !group.open) {
+        group.open = true;
+        target.scrollIntoView();
+      }
+    }
+
+    window.addEventListener('hashchange', openLinkedPractice);
+    openLinkedPractice();
+  </script>
 </body>
 </html>

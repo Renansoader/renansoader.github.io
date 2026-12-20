@@ -2,985 +2,601 @@
 %‚„œ”
 1 0 obj
 <<
-/Producer (pypdf)
-/Title (Renan Henrico Borges Pinto \174 Curr\355culo)
-/Author (Renan Henrico Borges Pinto)
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/Type /Pages
 /Count 1
-/Kids [ 4 0 R ]
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/Type /Catalog
-/Pages 2 0 R
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R ]
+/Contents 8 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Parent 2 0 R
+/Resources <<
+/Font 9 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
-/Type /Page
-/Resources <<
-/Font <<
-/R 5 0 R
-/B 6 0 R
->>
->>
-/MediaBox [ 0.0 0.0 595.28 841.89 ]
-/Parent 2 0 R
-/Annots [ 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R ]
-/Contents 29 0 R
->>
-endobj
-5 0 obj
-<<
-/Type /Font
-/Subtype /Type1
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
->>
-endobj
-6 0 obj
-<<
-/Type /Font
-/Subtype /Type1
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
->>
-endobj
-7 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 95.625 745.5 228.75 756.9 ]
-/Border [ 0 0 0 ]
 /A <<
 /S /URI
 /Type /Action
 /URI (mailto\072renanborges2003\100hotmail\056com)
 >>
-/P 4 0 R
+/Border [ 0 0 0 ]
+/Rect [ 175.9908 748.25745 295.632 759.79905 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
-8 0 obj
+5 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Rect [ 43 732.5 208.367188 743.9 ]
-/Border [ 0 0 0 ]
 /A <<
 /S /URI
 /Type /Action
 /URI (https\072\057\057www\056linkedin\056com\057in\057renanhenry\057)
 >>
-/P 4 0 R
+/Border [ 0 0 0 ]
+/Rect [ 48 734.51745 148.3716 746.05905 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
-9 0 obj
+6 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Rect [ 216.742188 732.5 349.367188 743.9 ]
-/Border [ 0 0 0 ]
 /A <<
 /S /URI
 /Type /Action
 /URI (https\072\057\057github\056com\057Renansoader)
 >>
-/P 4 0 R
+/Border [ 0 0 0 ]
+/Rect [ 155.982 734.51745 249.8268 746.05905 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
-10 0 obj
+7 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Rect [ 357.742188 732.5 478.921875 743.9 ]
-/Border [ 0 0 0 ]
 /A <<
 /S /URI
 /Type /Action
 /URI (https\072\057\057renansoader\056github\056io\057)
 >>
-/P 4 0 R
+/Border [ 0 0 0 ]
+/Rect [ 257.4372 734.51745 338.682 746.05905 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/Length 6368
+>>
+stream
+q
+1 0.0 0.0 1.145 0.0 -116 cm
+q
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 48 779.89 cm
+q
+0 g
+BT
+1 0 0 1 0 3 Tm
+/F2 21 Tf
+24 TL
+(Renan Henrico Borges Pinto) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 764.89 cm
+q
+0 g
+BT
+1 0 0 1 0 4 Tm
+/F2 11 Tf
+15 TL
+(Seguran\347a da Informa\347\343o \174 Redes\054 Linux e an\341lise de logs) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 752.89 cm
+q
+BT
+1 0 0 1 0 3.6 Tm
+12 TL
+/F1 8.4 Tf
+0 g
+<5265636966652c205045207f202b35352038312039393231332d36363831207f20> Tj
+(renanborges2003\100hotmail\056com) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 740.89 cm
+q
+BT
+1 0 0 1 0 3.6 Tm
+12 TL
+/F1 8.4 Tf
+0 g
+(linkedin\056com\057in\057renanhenry) Tj
+<207f20> Tj
+(github\056com\057Renansoader) Tj
+<207f20> Tj
+(renansoader\056github\056io) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 718.89 cm
+q
+0 g
+BT
+1 0 0 1 0 3.7 Tm
+/F2 10.3 Tf
+14 TL
+(PERFIL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 666.89 cm
+q
+0 g
+BT
+1 0 0 1 0 40.6 Tm
+/F1 9.4 Tf
+12.5 TL
+(Estudante de An\341lise e Desenvolvimento de Sistemas no IFPE\054 com forma\347\343o complementar em seguran\347a pela) Tj
+T*
+(CESAR School e Tempest\056 Pr\341tica acad\352mica em configura\347\343o de redes IPv4\054 diagn\363stico de conectividade e) Tj
+T*
+(administra\347\343o de servi\347os e logs em Linux\056 Experi\352ncia na Globo com integridade e rastreabilidade de arquivos em) Tj
+T*
+(processos de preserva\347\343o e migra\347\343o\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 644.89 cm
+q
+0 g
+BT
+1 0 0 1 0 3.7 Tm
+/F2 10.3 Tf
+14 TL
+(COMPET\312NCIAS T\311CNICAS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 630.39 cm
+q
+BT
+1 0 0 1 0 3.1 Tm
+12.5 TL
+/F2 9.4 Tf
+0 g
+(Sistemas e automa\347\343o\072) Tj
+/F1 9.4 Tf
+( Linux\054 Bash\054 permiss\365es\054 processos\054 systemd\054 journalctl\054 Windows\054 PowerShell e Python\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 601.99 cm
+q
+BT
+1 0 0 1 0 15.6 Tm
+12.5 TL
+/F2 9.4 Tf
+0 g
+(Redes e seguran\347a\072) Tj
+/F1 9.4 Tf
+( TCP\057IP\054 IPv4\054 sub\055redes\054 gateways\054 roteamento\054 ICMP\054 Cisco Packet Tracer e fundamentos de) Tj
+T*
+(seguran\347a web e OWASP Top 10\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 586.09 cm
+q
+BT
+1 0 0 1 0 3.1 Tm
+12.5 TL
+/F2 9.4 Tf
+0 g
+(Desenvolvimento\072) Tj
+/F1 9.4 Tf
+( Git e GitHub\054 testes com pytest\054 SQL e SQLite\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 564.09 cm
+q
+0 g
+BT
+1 0 0 1 0 3.7 Tm
+/F2 10.3 Tf
+14 TL
+(PROJETOS E PR\301TICAS ACAD\312MICAS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 524.59 cm
+q
+BT
+1 0 0 1 0 28.1 Tm
+12.5 TL
+/F2 9.4 Tf
+0 g
+(Redes de Computadores \174 IFPE\056) Tj
+/F1 9.4 Tf
+( Modelei uma topologia com duas sub\055redes IPv4 no Cisco Packet Tracer\054 configurei) Tj
+T*
+(endere\347os\054 gateways e roteador e comparei os resultados dos testes ICMP antes e depois da configura\347\343o para validar) Tj
+T*
+(a comunica\347\343o entre as redes\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 496.19 cm
+q
+BT
+1 0 0 1 0 15.6 Tm
+12.5 TL
+/F2 9.4 Tf
+0 g
+(Laborat\363rio Linux \174 IFPE\056) Tj
+/F1 9.4 Tf
+( Criei uma unidade systemd para executar um script Bash em segundo plano\056 Validei o) Tj
+T*
+(estado com systemctl\054 consultei logs com journalctl e inspecionei o processo em \057proc\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 442.79 cm
+q
+BT
+1 0 0 1 0 40.6 Tm
+12.5 TL
+/F2 9.4 Tf
+0 g
+(IAbadie \174 Liga Acad\352mica de Engenharia de Software do IFPE\056) Tj
+/F1 9.4 Tf
+( Colaborei em um assistente para d\372vidas de ADS) Tj
+T*
+(com recupera\347\343o de contexto \050RAG\051\056 A aplica\347\343o usa Python\054 embeddings multil\355ngues com sentence\055transformers\054) Tj
+T*
+(FAISS para indexa\347\343o e busca sem\342ntica e Streamlit na interface\056 Participei da avalia\347\343o das respostas\054 do ajuste da) Tj
+T*
+(base de perguntas frequentes e da revis\343o de c\363digo no reposit\363rio compartilhado\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 414.39 cm
+q
+BT
+1 0 0 1 0 15.6 Tm
+12.5 TL
+/F2 9.4 Tf
+0 g
+(Pesquisa aplicada \174 IFPE\056) Tj
+/F1 9.4 Tf
+( Bolsista na equipe de firmware ESP32 para pr\363teses mioel\351tricas\056 Desenvolvi um sketch) Tj
+T*
+(para diagnosticar a comunica\347\343o I\262C\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 392.39 cm
+q
+0 g
+BT
+1 0 0 1 0 3.7 Tm
+/F2 10.3 Tf
+14 TL
+(EXPERI\312NCIA PROFISSIONAL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 377.89 cm
+q
+BT
+1 0 0 1 0 3.1 Tm
+12.5 TL
+/F2 9.4 Tf
+0 g
+(Jovem Aprendiz \174 Departamento de Tecnologia e Acervo\054 Rede Globo) Tj
+/F1 9.4 Tf
+( \227 nov\0572023 a set\0572025\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 336.99 cm
+q
+0 g
+BT
+1 0 0 1 0 28.1 Tm
+/F1 9.4 Tf
+12.5 TL
+(Apoiei a preserva\347\343o\054 recupera\347\343o e migra\347\343o de arquivos audiovisuais entre armazenamento f\355sico e nuvem\054 com) Tj
+T*
+(foco em integridade e rastreabilidade\056 Padronizei metadados e colaborei com equipes t\351cnicas e de produ\347\343o seguindo) Tj
+T*
+(procedimentos e prazos\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 314.99 cm
+q
+0 g
+BT
+1 0 0 1 0 3.7 Tm
+/F2 10.3 Tf
+14 TL
+(FORMA\307\303O ACAD\312MICA) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 287.99 cm
+q
+BT
+1 0 0 1 0 15.6 Tm
+12.5 TL
+/F2 9.4 Tf
+0 g
+(Tecn\363logo em An\341lise e Desenvolvimento de Sistemas \174 IFPE) Tj
+/F1 9.4 Tf
+( \227 em andamento desde abr\0572026\056 Disciplinas em) Tj
+T*
+(andamento\072 Redes de Computadores e Sistemas Operacionais\056 Membro da LES IFPE e bolsista em pesquisa aplicada\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 259.59 cm
+q
+BT
+1 0 0 1 0 15.6 Tm
+12.5 TL
+/F2 9.4 Tf
+0 g
+(Tecn\363logo em An\341lise e Desenvolvimento de Sistemas \174 Descomplica Digital) Tj
+/F1 9.4 Tf
+( \227 em andamento desde abr\0572025\054) Tj
+T*
+(EAD\054 bolsista ProUni\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 237.59 cm
+q
+0 g
+BT
+1 0 0 1 0 3.7 Tm
+/F2 10.3 Tf
+14 TL
+(CURSOS E CERTIFICADOS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 185.59 cm
+q
+BT
+1 0 0 1 0 40.6 Tm
+12.5 TL
+/F1 9.4 Tf
+0 g
+(Linux Fundamentos \227 FIAP \227 40 h) Tj
+T*
+(Penetration Testing \227 CESAR School em parceria com a Tempest \227 40 h) Tj
+T*
+(Gest\343o de Infraestrutura de TI \227 FIAP \227 20 h) Tj
+T*
+(Fundamentos de Ciberseguran\347a \227 LinkedIn Learning \227 3 h 05 min) Tj
+T*
+(Comunica\347\343o P\372blica de Incidentes de Seguran\347a da Informa\347\343o \227 CISSA \227 7 h 30 min) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 151.09 cm
+q
+0 g
+BT
+1 0 0 1 0 3.7 Tm
+/F2 10.3 Tf
+14 TL
+(IDIOMAS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48 136.59 cm
+q
+0 g
+BT
+1 0 0 1 0 3.1 Tm
+/F1 9.4 Tf
+12.5 TL
+<506f7274756775ea73206e617469766f207f20496e676cea7320433220284546205345542c2038302f31303029> Tj
+T*
+ET
+Q
+Q
+Q
+q
+0.0 0.0 595.28 841.89 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0 g
+BT
+/F2-0 10.3 Tf
+12.36 TL
+ET
+BT
+1 0 0 1 48 134 Tm
+T*
+ET
+0 g
+BT
+/F1-0 9.4 Tf
+11.28 TL
+ET
+BT
+1 0 0 1 48 119 Tm
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+9 0 obj
+<<
+/F1 10 0 R
+/F1-0 11 0 R
+/F2 12 0 R
+/F2-0 13 0 R
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 11 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Rect [ 43 417.5 98.5625 429.5 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057Renansoader\057linux\055systemd\055daemon\055lab)
->>
-/P 4 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 12 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Rect [ 101.3125 417.5 128 429.5 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057Renansoader\057linux\055systemd\055daemon\055lab)
->>
-/P 4 0 R
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 13 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Rect [ 130.75 417.5 151.3125 429.5 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057Renansoader\057linux\055systemd\055daemon\055lab)
->>
-/P 4 0 R
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 14 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Rect [ 154.0625 417.5 194.625 429.5 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057Renansoader\057linux\055systemd\055daemon\055lab)
+/Author (Renan Henrico Borges Pinto)
+/CreationDate (D\07220261219121352\05503\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261219121352\05503\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Renan Henrico \174 Seguran\347a da Informa\347\343o)
+/Trapped /False
 >>
-/P 4 0 R
->>
-endobj
-15 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 54 122.9 87.9375 134.6 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057coursera\056org\057verify\057UL9GC1JL0VHX)
->>
-/P 4 0 R
->>
-endobj
-16 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 90.625 122.9 146.625 134.6 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057coursera\056org\057verify\057UL9GC1JL0VHX)
->>
-/P 4 0 R
->>
-endobj
-17 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 149.3125 122.9 162.25 134.6 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057coursera\056org\057verify\057UL9GC1JL0VHX)
->>
-/P 4 0 R
->>
-endobj
-18 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 164.9375 122.9 215 134.6 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057coursera\056org\057verify\057UL9GC1JL0VHX)
->>
-/P 4 0 R
->>
-endobj
-19 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 217.6875 122.9 230.625 134.6 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057coursera\056org\057verify\057UL9GC1JL0VHX)
->>
-/P 4 0 R
->>
-endobj
-20 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 233.3125 122.9 257.5625 134.6 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057coursera\056org\057verify\057UL9GC1JL0VHX)
->>
-/P 4 0 R
->>
-endobj
-21 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 260.25 122.9 288.25 134.6 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057coursera\056org\057verify\057UL9GC1JL0VHX)
->>
-/P 4 0 R
->>
-endobj
-22 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 290.9375 122.9 300.625 134.6 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057coursera\056org\057verify\057UL9GC1JL0VHX)
->>
-/P 4 0 R
->>
-endobj
-23 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 303.3125 122.9 342.625 134.6 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057coursera\056org\057verify\057UL9GC1JL0VHX)
->>
-/P 4 0 R
->>
-endobj
-24 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 156.25 49.7 169.0625 61.7 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057cert\056efset\056org\057cFiEHy)
->>
-/P 4 0 R
->>
-endobj
-25 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 171.8125 49.7 191.3125 61.7 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057cert\056efset\056org\057cFiEHy)
->>
-/P 4 0 R
->>
-endobj
-26 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 194.0625 49.7 206.875 61.7 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057cert\056efset\056org\057cFiEHy)
->>
-/P 4 0 R
->>
-endobj
-27 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 209.625 49.7 231.875 61.7 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057cert\056efset\056org\057cFiEHy)
->>
-/P 4 0 R
->>
-endobj
-28 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 234.625 49.7 271.8125 61.7 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057cert\056efset\056org\057cFiEHy)
->>
-/P 4 0 R
->>
-endobj
-29 0 obj
-<<
-/Length 29925
->>
-stream
-BT /B 24 Tf 0 g 1 0 0 1 43.00 790.00 Tm <52656e616e> Tj ET
-BT /B 24 Tf 0 g 1 0 0 1 123.12 790.00 Tm <48656e7269636f> Tj ET
-BT /B 24 Tf 0 g 1 0 0 1 219.25 790.00 Tm <426f72676573> Tj ET
-BT /B 24 Tf 0 g 1 0 0 1 308.69 790.00 Tm <50696e746f> Tj ET
-BT /B 12 Tf 0 g 1 0 0 1 43.00 763.50 Tm <457374e167696f> Tj ET
-BT /B 12 Tf 0 g 1 0 0 1 89.62 763.50 Tm <656d> Tj ET
-BT /B 12 Tf 0 g 1 0 0 1 110.31 763.50 Tm <43696265727365677572616ee761> Tj ET
-BT /B 12 Tf 0 g 1 0 0 1 204.38 763.50 Tm <7c> Tj ET
-BT /B 12 Tf 0 g 1 0 0 1 211.06 763.50 Tm <4c696e75782c> Tj ET
-BT /B 12 Tf 0 g 1 0 0 1 249.62 763.50 Tm <7265646573> Tj ET
-BT /B 12 Tf 0 g 1 0 0 1 285.00 763.50 Tm <65> Tj ET
-BT /B 12 Tf 0 g 1 0 0 1 295.00 763.50 Tm <70656e74657374> Tj ET
-BT /R 9.4 Tf 0 g 1 0 0 1 43.00 747.50 Tm <5265636966652c> Tj ET
-BT /R 9.4 Tf 0 g 1 0 0 1 74.75 747.50 Tm <5045> Tj ET
-BT /R 9.4 Tf 0 g 1 0 0 1 89.88 747.50 Tm <b7> Tj ET
-BT /R 9.4 Tf 0 g 1 0 0 1 95.62 747.50 Tm <72656e616e626f726765733230303340686f746d61696c2e636f6d> Tj ET
-BT /R 9.4 Tf 0 g 1 0 0 1 43.00 734.50 Tm <68747470733a2f2f7777772e6c696e6b6564696e2e636f6d2f696e2f72656e616e68656e72792f> Tj ET
-BT /R 9.4 Tf 0 g 1 0 0 1 210.99 734.50 Tm <b7> Tj ET
-BT /R 9.4 Tf 0 g 1 0 0 1 216.74 734.50 Tm <68747470733a2f2f6769746875622e636f6d2f52656e616e736f61646572> Tj ET
-BT /R 9.4 Tf 0 g 1 0 0 1 351.99 734.50 Tm <b7> Tj ET
-BT /R 9.4 Tf 0 g 1 0 0 1 357.74 734.50 Tm <68747470733a2f2f72656e616e736f616465722e6769746875622e696f2f> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 43.00 713.50 Tm <50657266696c> Tj ET
-0 G 0.55 w 43 708.50 m 552 708.50 l S
-BT /R 10 Tf 0 g 1 0 0 1 43.00 697.50 Tm <4573747564616e7465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 90.75 697.50 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 104.62 697.50 Tm <416ee16c697365> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 140.25 697.50 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 148.56 697.50 Tm <446573656e766f6c76696d656e746f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 228.06 697.50 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 241.94 697.50 Tm <53697374656d6173> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 285.81 697.50 Tm <6e6f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 299.69 697.50 Tm <494650452c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 327.44 697.50 Tm <636f6d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 349.06 697.50 Tm <666f726d61e7e36f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 393.44 697.50 Tm <636f6d706c656d656e746172> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 459.50 697.50 Tm <656d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 476.12 697.50 Tm <50656e6574726174696f6e> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 43.00 684.90 Tm <54657374696e67> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 78.54 684.90 Tm <70656c61> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 100.23 684.90 Tm <4345534152> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 137.54 684.90 Tm <5363686f6f6c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 170.92 684.90 Tm <656d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 187.54 684.90 Tm <7061726365726961> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 226.42 684.90 Tm <636f6d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 248.04 684.90 Tm <61> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 256.36 684.90 Tm <54656d706573742e> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 300.71 684.90 Tm <5072e174696361> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 334.59 684.90 Tm <656d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 351.21 684.90 Tm <61646d696e6973747261e7e36f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 416.21 684.90 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 430.09 684.90 Tm <7365727669e76f73> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 469.53 684.90 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 477.84 684.90 Tm <6c6f6773> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 498.96 684.90 Tm <656d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 515.59 684.90 Tm <4c696e75782c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 43.00 672.30 Tm <636f6e666967757261e7e36f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 103.00 672.30 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 116.88 672.30 Tm <7265646573> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 144.62 672.30 Tm <49507634> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 167.38 672.30 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 175.69 672.30 Tm <646961676ef3737469636f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 229.06 672.30 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 242.94 672.30 Tm <636f6e656374697669646164652e> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 309.62 672.30 Tm <426f6c7369737461> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 347.44 672.30 Tm <656d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 364.06 672.30 Tm <7065737175697361> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 406.88 672.30 Tm <61706c6963616461> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 446.94 672.30 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 455.25 672.30 Tm <6d656d62726f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 494.62 672.30 Tm <6461> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 508.50 672.30 Tm <4c696761> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 43.00 659.70 Tm <41636164ea6d696361> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 95.25 659.70 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 109.12 659.70 Tm <456e67656e6861726961> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 163.06 659.70 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 176.94 659.70 Tm <536f667477617265> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 219.12 659.70 Tm <646f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 233.00 659.70 Tm <494650452e> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 43.00 641.10 Tm <436f6d706574ea6e63696173> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 124.62 641.10 Tm <74e9636e69636173> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 173.69 641.10 Tm <2868617264> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 205.56 641.10 Tm <736b696c6c7329> Tj ET
-0 G 0.55 w 43 636.10 m 552 636.10 l S
-BT /B 10 Tf 0 g 1 0 0 1 43.00 625.10 Tm <4c696e7578> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 72.44 625.10 Tm <65> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 80.75 625.10 Tm <6175746f6d61e7e36f3a> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 139.62 625.10 Tm <4b616c69> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 159.12 625.10 Tm <4c696e75782c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 188.56 625.10 Tm <426173682c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 216.88 625.10 Tm <7065726d697373f565732c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 273.50 625.10 Tm <70726f636573736f732c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 324.56 625.10 Tm <73797374656d642c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 367.25 625.10 Tm <6a6f75726e616c63746c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 410.06 625.10 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 418.38 625.10 Tm <507974686f6e2e> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 43.00 612.50 Tm <52656465733a> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 79.12 612.50 Tm <66756e64616d656e746f73> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 139.62 612.50 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 153.50 612.50 Tm <5443502f49502c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 191.23 612.50 Tm <495076342c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 216.73 612.50 Tm <7375622d72656465732c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 266.67 612.50 Tm <726f7465616d656e746f2c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 322.67 612.50 Tm <49434d50> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 350.42 612.50 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 358.73 612.50 Tm <436973636f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 386.54 612.50 Tm <5061636b6574> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 419.85 612.50 Tm <5472616365722e> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 43.00 599.90 Tm <5365677572616ee761> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 96.94 599.90 Tm <7765623a> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 122.44 599.90 Tm <66756e64616d656e746f73> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 182.94 599.90 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 196.81 599.90 Tm <48545450> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 225.75 599.90 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 234.06 599.90 Tm <4f57415350> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 274.06 599.90 Tm <546f70> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 294.04 599.90 Tm <31302c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 310.66 599.90 Tm <636f6d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 332.29 599.90 Tm <42757270> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 356.16 599.90 Tm <5375697465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 381.73 599.90 Tm <656d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 398.35 599.90 Tm <65737475646f2e> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 43.00 587.30 Tm <56657273696f6e616d656e746f3a> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 121.30 587.30 Tm <476974> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 136.80 587.30 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 145.12 587.30 Tm <476974487562> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 178.99 587.30 Tm <656d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 195.62 587.30 Tm <70726f6a65746f73> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 233.93 587.30 Tm <696e646976696475616973> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 283.49 587.30 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 291.80 587.30 Tm <636f6c61626f72617469766f732e> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 43.00 568.70 Tm <436f6d706574ea6e63696173> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 124.62 568.70 Tm <696e746572706573736f616973> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 201.75 568.70 Tm <28736f6674> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 229.75 568.70 Tm <736b696c6c7329> Tj ET
-0 G 0.55 w 43 563.70 m 552 563.70 l S
-BT /R 10 Tf 0 g 1 0 0 1 43.00 552.70 Tm <436f6c61626f7261e7e36f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 102.50 552.70 Tm <656d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 119.12 552.70 Tm <6571756970652c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 154.69 552.70 Tm <636f6d756e696361e7e36f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 216.38 552.70 Tm <636f6d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 238.00 552.70 Tm <65717569706573> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 275.81 552.70 Tm <74e9636e69636173> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 315.25 552.70 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 323.56 552.70 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 337.44 552.70 Tm <70726f6475e7e36f2c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 384.62 552.70 Tm <6f7267616e697a61e7e36f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 441.88 552.70 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 450.19 552.70 Tm <6174656ee7e36f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 488.50 552.70 Tm <61> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 496.81 552.70 Tm <646574616c6865732e> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 43.00 534.10 Tm <457870657269ea6e636961> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 110.62 534.10 Tm <70726f66697373696f6e616c> Tj ET
-0 G 0.55 w 43 529.10 m 552 529.10 l S
-BT /B 10 Tf 0 g 1 0 0 1 43.00 518.10 Tm <4a6f76656d> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 77.44 518.10 Tm <417072656e64697a> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 123.00 518.10 Tm <6e6f> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 138.00 518.10 Tm <446570617274616d656e746f> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 208.00 518.10 Tm <6465> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 222.44 518.10 Tm <5465636e6f6c6f676961> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 277.99 518.10 Tm <65> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 286.30 518.10 Tm <41636572766f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 322.99 518.10 Tm <b7> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 329.05 518.10 Tm <52656465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 355.74 518.10 Tm <476c6f626f2c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 387.93 518.10 Tm <6e6f762f32303233967365742f32303235> Tj ET
-BT /R 9 Tf 0 g 1 0 0 1 43 505.50 Tm <95> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 54.00 505.50 Tm <41706f696569> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 83.50 505.50 Tm <61> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 91.56 505.50 Tm <7072657365727661e7e36f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 147.62 505.50 Tm <65> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 155.69 505.50 Tm <61> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 163.75 505.50 Tm <7265637570657261e7e36f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 220.31 505.50 Tm <646f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 233.75 505.50 Tm <61636572766f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 265.56 505.50 Tm <617564696f76697375616c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 316.62 505.50 Tm <65> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 324.69 505.50 Tm <61> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 332.75 505.50 Tm <6d69677261e7e36f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 375.25 505.50 Tm <6465> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 388.69 505.50 Tm <6172717569766f73> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 428.00 505.50 Tm <656e747265> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 452.75 505.50 Tm <61726d617a656e616d656e746f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 525.38 505.50 Tm <66ed7369636f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 54.00 492.70 Tm <65> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 62.06 492.70 Tm <6e7576656d2c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 96.50 492.70 Tm <636f6d> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 117.50 492.70 Tm <6174656ee7e36f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 154.62 492.70 Tm <e0> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 162.69 492.70 Tm <696e746567726964616465> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 213.19 492.70 Tm <65> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 221.25 492.70 Tm <e0> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 229.31 492.70 Tm <7261737472656162696c6964616465> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 295.44 492.70 Tm <646f73> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 313.75 492.70 Tm <6d61746572696169732e> Tj ET
-BT /R 9 Tf 0 g 1 0 0 1 43 479.90 Tm <95> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 54.00 479.90 Tm <5265616c697a6569> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 91.06 479.90 Tm <64656375706167656d2c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 147.00 479.90 Tm <636174616c6f6761e7e36f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 201.88 479.90 Tm <65> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 209.94 479.90 Tm <706164726f6e697a61e7e36f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 270.75 479.90 Tm <6465> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 284.19 479.90 Tm <6d6574616461646f73> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 334.75 479.90 Tm <656d> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 350.88 479.90 Tm <6772616e646573> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 388.56 479.90 Tm <766f6c756d6573> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 427.31 479.90 Tm <6465> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 440.75 479.90 Tm <6d6174657269616c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 477.81 479.90 Tm <617564696f76697375616c2c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 54.00 467.10 Tm <666163696c6974616e646f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 100.19 467.10 Tm <61> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 108.25 467.10 Tm <6964656e746966696361e7e36f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 164.69 467.10 Tm <65> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 172.75 467.10 Tm <61> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 180.81 467.10 Tm <6c6f63616c697a61e7e36f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 231.38 467.10 Tm <646f73> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 249.69 467.10 Tm <6172717569766f732e> Tj ET
-BT /R 9 Tf 0 g 1 0 0 1 43 454.30 Tm <95> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 54.00 454.30 Tm <436f6c61626f726569> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 98.06 454.30 Tm <636f6d> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 119.06 454.30 Tm <65717569706573> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 155.62 454.30 Tm <74e9636e69636173> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 193.88 454.30 Tm <65> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 201.94 454.30 Tm <6465> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 215.38 454.30 Tm <70726f6475e7e36f2c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 261.12 454.30 Tm <73656775696e646f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 303.06 454.30 Tm <70726f636564696d656e746f73> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 369.25 454.30 Tm <706164726f6e697a61646f73> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 430.06 454.30 Tm <65> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 438.12 454.30 Tm <7072617a6f73> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 469.94 454.30 Tm <646f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 483.38 454.30 Tm <7365746f722e> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 43.00 435.50 Tm <50726f6a65746f73> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 92.12 435.50 Tm <65> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 101.69 435.50 Tm <7065737175697361> Tj ET
-0 G 0.55 w 43 430.50 m 552 430.50 l S
-BT /B 10 Tf 0 g 1 0 0 1 43.00 419.50 Tm <4c61626f726174f372696f> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 101.31 419.50 Tm <4c696e7578> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 130.75 419.50 Tm <636f6d> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 154.06 419.50 Tm <73797374656d64> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 197.38 419.50 Tm <b7> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 203.44 419.50 Tm <32303236> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 43.00 406.90 Tm <4372696569> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 66.38 406.90 Tm <756d61> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 88.56 406.90 Tm <756e6964616465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 126.94 406.90 Tm <73797374656d64> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 166.88 406.90 Tm <70617261> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 189.62 406.90 Tm <6578656375746172> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 230.69 406.90 Tm <756d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 247.31 406.90 Tm <736372697074> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 273.94 406.90 Tm <42617368> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 299.50 406.90 Tm <656d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 316.12 406.90 Tm <736567756e646f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 357.25 406.90 Tm <706c616e6f2e> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 387.25 406.90 Tm <56616c69646569> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 420.11 406.90 Tm <6f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 428.43 406.90 Tm <7365727669e76f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 462.86 406.90 Tm <636f6d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 484.49 406.90 Tm <73797374656d63746c2c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 43.00 394.30 Tm <636f6e73756c746569> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 85.25 394.30 Tm <6c6f6773> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 106.38 394.30 Tm <636f6d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 128.00 394.30 Tm <6a6f75726e616c63746c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 170.81 394.30 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 179.12 394.30 Tm <696e73706563696f6e6569> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 232.00 394.30 Tm <6f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 240.31 394.30 Tm <70726f636573736f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 283.62 394.30 Tm <656d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 300.25 394.30 Tm <2f70726f632e> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 43.00 379.20 Tm <436f6e666967757261e7e36f> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 110.25 379.20 Tm <49507634> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 133.56 379.20 Tm <65> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 141.88 379.20 Tm <726f7465616d656e746f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 199.06 379.20 Tm <b7> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 205.12 379.20 Tm <494650452c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 232.88 379.20 Tm <32303236> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 43.00 366.60 Tm <436f6e66696775726569> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 91.38 366.60 Tm <64756173> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 115.81 366.60 Tm <7375622d7265646573> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 163.00 366.60 Tm <6e6f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 176.88 366.60 Tm <436973636f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 204.69 366.60 Tm <5061636b6574> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 238.00 366.60 Tm <547261636572> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 269.62 366.60 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 277.93 366.60 Tm <636f6d7061726569> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 321.81 366.60 Tm <61> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 330.12 366.60 Tm <636f6e65637469766964616465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 394.06 366.60 Tm <766961> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 409.62 366.60 Tm <49434d50> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 437.37 366.60 Tm <616e746573> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 464.56 366.60 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 472.87 366.60 Tm <6465706f6973> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 505.12 366.60 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 43.00 354.00 Tm <636f6e66696775726172> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 90.19 354.00 Tm <6f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 98.50 354.00 Tm <726f746561646f72> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 138.44 354.00 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 146.75 354.00 Tm <6f73> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 160.06 354.00 Tm <67617465776179732e> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 43.00 338.90 Tm <4669726d77617265> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 90.12 338.90 Tm <70617261> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 114.00 338.90 Tm <7072f37465736573> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 158.44 338.90 Tm <6d696f656ce9747269636173> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 219.44 338.90 Tm <b7> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 225.50 338.90 Tm <494650452c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 253.25 338.90 Tm <3230323696617475616c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 43.00 326.30 Tm <426f6c7369737461> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 80.81 326.30 Tm <6e61> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 94.69 326.30 Tm <657175697065> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 127.50 326.30 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 141.38 326.30 Tm <6669726d77617265> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 182.44 326.30 Tm <45535033322e> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 219.12 326.30 Tm <446573656e766f6c7669> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 270.88 326.30 Tm <756d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 287.50 326.30 Tm <736b65746368> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 319.12 326.30 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 333.00 326.30 Tm <646961676ef3737469636f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 386.38 326.30 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 400.25 326.30 Tm <636f6d756e696361e7e36f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 461.94 326.30 Tm <49b2432e> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 43.00 311.20 Tm <49416261646965> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 81.88 311.20 Tm <b7> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 87.94 311.20 Tm <4c4553> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 109.62 311.20 Tm <494650452c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 137.38 311.20 Tm <32303236> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 43.00 298.60 Tm <436f6c61626f726569> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 88.62 298.60 Tm <656d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 105.25 298.60 Tm <756d61> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 127.44 298.60 Tm <61706c696361e7e36f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 172.50 298.60 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 186.38 298.60 Tm <70657267756e746173> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 233.56 298.60 Tm <6672657175656e746573> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 283.50 298.60 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 297.38 298.60 Tm <414453> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 320.75 298.60 Tm <636f6d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 342.38 298.60 Tm <6275736361> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 371.81 298.60 Tm <73656de26e74696361> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 420.12 298.60 Tm <656d> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 436.75 298.60 Tm <507974686f6e2c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 473.38 298.60 Tm <4641495353> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 505.05 298.60 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 43.00 286.00 Tm <53747265616d6c69742e> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 43.00 264.90 Tm <466f726d61e7e36f> Tj ET
-0 G 0.55 w 43 259.90 m 552 259.90 l S
-BT /B 10 Tf 0 g 1 0 0 1 43.00 248.90 Tm <416ee16c697365> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 81.31 248.90 Tm <65> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 89.62 248.90 Tm <446573656e766f6c76696d656e746f> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 175.19 248.90 Tm <6465> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 189.62 248.90 Tm <53697374656d6173> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 236.25 248.90 Tm <b7> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 242.31 248.90 Tm <494650452c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 270.06 248.90 Tm <6465736465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 300.06 248.90 Tm <6162722f323032362e> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 43.00 236.30 Tm <4469736369706c696e6173> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 98.50 236.30 Tm <656d> Tj ET
-BT /B 10 Tf 0 g 1 0 0 1 115.69 236.30 Tm <616e64616d656e746f3a> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 175.12 236.30 Tm <5265646573> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 206.81 236.30 Tm <6465> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 220.69 236.30 Tm <436f6d70757461646f726573> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 289.00 236.30 Tm <65> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 297.31 236.30 Tm <53697374656d6173> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 341.19 236.30 Tm <4f7065726163696f6e6169732e> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 43.00 217.70 Tm <437572736f73> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 85.75 217.70 Tm <65> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 95.31 217.70 Tm <636572746966696361646f73> Tj ET
-0 G 0.55 w 43 212.70 m 552 212.70 l S
-BT /R 9 Tf 0 g 1 0 0 1 43 201.70 Tm <95> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 54.00 201.70 Tm <50656e6574726174696f6e> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 110.00 201.70 Tm <54657374696e67> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 147.18 201.70 Tm <b7> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 153.11 201.70 Tm <4345534152> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 189.11 201.70 Tm <5363686f6f6c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 221.36 201.70 Tm <656d> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 237.49 201.70 Tm <7061726365726961> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 275.18 201.70 Tm <636f6d> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 296.18 201.70 Tm <61> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 304.24 201.70 Tm <54656d706573742c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 347.29 201.70 Tm <3430682c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 368.79 201.70 Tm <636f6e636c75ed646f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 412.91 201.70 Tm <656d> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 429.04 201.70 Tm <30312f31322f32303236> Tj ET
-BT /R 9 Tf 0 g 1 0 0 1 43 188.90 Tm <95> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 54.00 188.90 Tm <46756e64616d656e746f73> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 120.31 188.90 Tm <6465> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 134.31 188.90 Tm <43696265727365677572616ee761> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 210.19 188.90 Tm <b7> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 216.12 188.90 Tm <4c696e6b6564496e> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 255.38 188.90 Tm <4c6561726e696e672c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 298.38 188.90 Tm <336830352c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 325.25 188.90 Tm <6f75742f32303236> Tj ET
-BT /R 9 Tf 0 g 1 0 0 1 43 176.10 Tm <95> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 54.00 176.10 Tm <436f6e686563696d656e746f73> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 129.44 176.10 Tm <6465> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 143.44 176.10 Tm <43696265727365677572616ee7613a> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 222.56 176.10 Tm <5465726d696e6f6c6f67696173> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 291.49 176.10 Tm <b7> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 297.43 176.10 Tm <4c696e6b6564496e> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 336.68 176.10 Tm <4c6561726e696e672c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 379.68 176.10 Tm <3430> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 393.11 176.10 Tm <6d696e2c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 414.05 176.10 Tm <6e6f762f32303236> Tj ET
-BT /R 9 Tf 0 g 1 0 0 1 43 163.30 Tm <95> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 54.00 163.30 Tm <4861636b> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 79.81 163.30 Tm <746f> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 91.69 163.30 Tm <4c6561726e> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 120.75 163.30 Tm <b7> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 126.69 163.30 Tm <496d657273e36f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 164.38 163.30 Tm <656d> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 180.50 163.30 Tm <7365677572616ee761> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 228.44 163.30 Tm <6f66656e736976612c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 269.88 163.30 Tm <4861636b696e67> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 307.56 163.30 Tm <436c75622c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 332.81 163.30 Tm <39682c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 348.94 163.30 Tm <6f75742f32303236> Tj ET
-BT /R 9 Tf 0 g 1 0 0 1 43 150.50 Tm <95> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 54.00 150.50 Tm <576562696ee172696f> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 103.50 150.50 Tm <436f6d756e696361e7e36f> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 169.75 150.50 Tm <50fa626c696361> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 206.87 150.50 Tm <6465> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 220.87 150.50 Tm <496e636964656e746573> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 271.50 150.50 Tm <6465> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 285.50 150.50 Tm <5365677572616ee761> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 337.68 150.50 Tm <6461> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 351.68 150.50 Tm <496e666f726d61e7e36f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 406.62 150.50 Tm <b7> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 412.56 150.50 Tm <43495353412c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 446.93 150.50 Tm <376833302c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 473.81 150.50 Tm <6f75742f32303236> Tj ET
-BT /R 9 Tf 0 g 1 0 0 1 43 137.70 Tm <95> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 54.00 137.70 Tm <47657374e36f> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 89.56 137.70 Tm <6465> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 103.56 137.70 Tm <496e667261657374727574757261> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 169.25 137.70 Tm <6465> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 183.25 137.70 Tm <5449> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 194.56 137.70 Tm <b7> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 200.50 137.70 Tm <464941502c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 227.36 137.70 Tm <4e616e6f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 253.17 137.70 Tm <436f757273652c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 289.79 137.70 Tm <3230682c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 311.29 137.70 Tm <7365742f32303236> Tj ET
-BT /R 9 Tf 0 g 1 0 0 1 43 124.90 Tm <95> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 54.00 124.90 Tm <50726f6d7074> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 90.62 124.90 Tm <456e67696e656572696e67> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 149.31 124.90 Tm <666f72> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 164.94 124.90 Tm <47656e65726174697665> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 217.69 124.90 Tm <41493a> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 233.31 124.90 Tm <4275696c64> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 260.25 124.90 Tm <426574746572> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 290.94 124.90 Tm <4149> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 303.31 124.90 Tm <50726f6d707473> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 345.31 124.90 Tm <b7> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 351.25 124.90 Tm <49424d> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 371.12 124.90 Tm <766961> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 386.19 124.90 Tm <436f7572736572612c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 431.44 124.90 Tm <6e6f762f32303236> Tj ET
-BT /R 9 Tf 0 g 1 0 0 1 43 112.10 Tm <95> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 54.00 112.10 Tm <496e74656c6967ea6e636961> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 110.00 112.10 Tm <4172746966696369616c> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 151.44 112.10 Tm <65> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 159.50 112.10 Tm <436f6d7075746163696f6e616c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 232.25 112.10 Tm <b7> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 238.19 112.10 Tm <464941502c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 265.04 112.10 Tm <4e616e6f> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 290.86 112.10 Tm <436f757273652c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 327.48 112.10 Tm <3830682c> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 348.98 112.10 Tm <7365742f32303236> Tj ET
-BT /R 9 Tf 0 g 1 0 0 1 43 99.30 Tm <95> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 54.00 99.30 Tm <4941> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 66.38 99.30 Tm <45787072657373> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 106.69 99.30 Tm <b7> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 112.62 99.30 Tm <53696d706c6966696361> Tj ET
-BT /R 9.7 Tf 0 g 1 0 0 1 156.62 99.30 Tm <547265696e616d656e746f73> Tj ET
-BT /R 9 Tf 0 g 1 0 0 1 43 86.50 Tm <95> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 54.00 86.50 Tm <50686f746f73686f70> Tj ET
-BT /B 9.7 Tf 0 g 1 0 0 1 107.38 86.50 Tm <435336> Tj ET
-BT /B 11.5 Tf 0 g 1 0 0 1 43.00 67.70 Tm <4964696f6d6173> Tj ET
-0 G 0.55 w 43 62.70 m 552 62.70 l S
-BT /R 10 Tf 0 g 1 0 0 1 43.00 51.70 Tm <506f7274756775ea73> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 91.31 51.70 Tm <6e617469766f> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 120.75 51.70 Tm <b7> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 126.81 51.70 Tm <496e676cea73> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 156.25 51.70 Tm <4546> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 171.81 51.70 Tm <534554> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 194.06 51.70 Tm <4332> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 209.62 51.70 Tm <676572616c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 234.62 51.70 Tm <2838302f31303029> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 271.81 51.70 Tm <2c> Tj ET
-BT /R 10 Tf 0 g 1 0 0 1 277.31 51.70 Tm <64657a2f32303236> Tj ET
-endstream
 endobj
 xref
-0 30
+0 15
 0000000000 65535 f 
 0000000015 00000 n 
-0000000145 00000 n 
-0000000204 00000 n 
-0000000253 00000 n 
-0000000563 00000 n 
-0000000660 00000 n 
-0000000762 00000 n 
-0000000956 00000 n 
-0000001170 00000 n 
-0000001374 00000 n 
-0000001582 00000 n 
-0000001813 00000 n 
-0000002046 00000 n 
-0000002282 00000 n 
-0000002519 00000 n 
-0000002726 00000 n 
-0000002937 00000 n 
-0000003149 00000 n 
-0000003358 00000 n 
-0000003571 00000 n 
-0000003785 00000 n 
-0000003995 00000 n 
-0000004208 00000 n 
-0000004421 00000 n 
-0000004620 00000 n 
-0000004821 00000 n 
-0000005021 00000 n 
-0000005220 00000 n 
-0000005420 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000373 00000 n 
+0000000569 00000 n 
+0000000780 00000 n 
+0000000978 00000 n 
+0000001179 00000 n 
+0000007599 00000 n 
+0000007668 00000 n 
+0000007776 00000 n 
+0000007884 00000 n 
+0000007997 00000 n 
+0000008110 00000 n 
 trailer
 <<
-/Size 30
-/Root 3 0 R
-/Info 1 0 R
+/Size 15
+/Root 1 0 R
+/Info 14 0 R
+/ID [ <25864fabd9bdd3cd7f5099b2c82c40d2> <25864fabd9bdd3cd7f5099b2c82c40d2> ]
 >>
 startxref
-35399
-%%EOF
-3 1 obj
-<<
-/Type /Catalog
-/Pages 2 0 R
- /AF [31 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 31 0 R] >> >> >>
-endobj
-30 0 obj
-<< /Length 24288 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
-stream
-  ^‡jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^∫jumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:bfdc69cb-9029-4024-82e2-974c6efaf86a   ™jumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
-</svg>
-  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    Îcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnamekgpt-6.2-solgversionkgpt-6.2-soldwhenx2026-12-03T13:55:57.680180ZrallActionsIncludedÙ   §jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    tcbor•jexclusionsÅ¢estartç flength^‡dnamenjumbf manifestcalgfsha256dhashX _®ûÈ7 ãæµ7|ˆ•g£†µ∞‰îÇŸÑ^<∂,Œcpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:f459f94f-803b-4fb6-a695-f34943eaf50atclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:bfdc69cb-9029-4024-82e2-974c6efaf86a/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX Ô®Q‘ Ñ2:≈Y∂x—6>5È'˚–4Ú‰Ò«•ª¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX T§s‹€ºë–∆YÍå·¯ébåÎØö`BBˆ˝a1}÷hdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
-SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
-OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
-Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
-ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
-9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
-+ÉË^0)U%"0 ++$
-+ÉË^0UÛùM‘Àùr¯F
-vG•hOt0Uˇ¿0	+ÉË^
-+ÉË^
-03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
-m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
-SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
-SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
-Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
-÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
-ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
-+ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
-+ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
-¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYå0Çà	*ÜHÜ˜†Çy0Çu10	`ÜHe 0Åà*ÜHÜ˜	†yw0u
-+Éø0010	`ÜHe  c‘_lE	 ƒ#≈uÉynBX∂8ˇ◊’g¡†¡7…c	 ìPŸ‰ˇ≈÷Ÿ20261203135558.544593Z0Ä	 ®xsF∏{)V†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
-OpenAI OpCo, LLC10
-UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
-OpenAI OpCo, LLC10
-UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
-ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
-+0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
-a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
-OpenAI OpCo, LLC10
-UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
-OpenAI OpCo, LLC10
-UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
-J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
-+0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
-Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
-OpenAI OpCo, LLC10
-UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
-OpenAI OpCo, LLC10
-UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
-Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
-¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
-¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
-HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
-ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
-Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
-OpenAI OpCo, LLC10
-UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" »›TŸà˝∞CZ*ÖQáTA?Ì‹xsé$HHãÕô0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
-OpenAI OpCo, LLC10
-UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄu0àL:É…çÍ
-”*Tû{ª≤»Vu$Ë“HSƒ≈|'ı◊ÀøX˙é˘€ñ—˚‘"˛?ò@ÖE_Ÿ1öÊù´óxÊyYµèÆÛ›-ækFnià7sUÀ>≈I÷Ià≥§ø∞ö°%4π%yìå£bÚu∫%ıûû©H@k#ö∆Ω3Ã5µÈ8•ƒÚ´≠Ñ—ÂaOY©ásÑ]¡`è÷éAçπÏÊ;ˇ¶aùVõø¨DÑÁ¥ﬁvÖ¸˘ygGÔ•>¥- 2[´ågá;gO–˜Cz@‹ÖTµ”´ûó∂óÍ≈ ∞Õﬁ,Wy—ı§Åí/œŸ¨[@I≥yóTd7]10◊‰úùæ[L∞˘ó»ÛÆﬁT›vLûØgs™dÀ0º%â∂}2 #È5≥ ÁQÁ∂7]˘I»óˆ«Ã{®—«≤ÚÖ¯ÆÖˆj;‘ïçw·/œ‘∫˜π?ÿ‘$$lqê˘vu? ≤{ÎÂ{¿AòIK?merVals°hocspValsÅY◊0Ç”
- †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢mÃ†g\¿ÃwY◊UBÉ≤÷+20261203134343Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
-9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261203134343Z†20261210134342Z°"0 0	+020161205134343Z°#0!0	+0ÊáËT)aá∫ÉXXY<0	*ÜHÜ˜ ÇÅ ©∑jÇû˝µ≈4ãeÄÙ˛uE∑⁄Òª åÄ±Ünæ2˜-Îçeñ=VRæ≈d¸¬»∂ÿßÎ_?{p3	ÒµM^cƒN@X/“ò[º,ß†…âÎc∫¡GÖ√,fåÀL:óqy˜YØßÙ“G£”sáT-ó?Lj7Á}Í£w4ñí,xÜ‡y¶`È‡ñ|ú¸¨'≤.4@)Bò¬’ÂüøË8ﬁàèOôErUbÂ¿”ÀøTPs∏hﬁ><±E´üë’üæZÈâ¸Cˆ~ΩãVeauì∂+1¢7ú9≤f§#_˛öL.Kûˇ6n˚¶wâÈÑ•qeLùã´ }5^äN”ó™Â˘¨"pÙ!#jk±Dw/"x¸ñ`∆…˘†… ËÅ„˜r∞ÔV€ØÕª8W∆íOô˜˛π–Ã˙tñú˝‘$Ê∞ì Ä©©PØ ñ‚å=*§åX$&“òW°K¨£Ù˝Hä^‹Ÿ≥Gr©I⁄øzöCÑÈpRÎ⁄büg°†Ç10Ç-0Ç)0Ç†pßπß⁄!ıD–Æ≤D0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
-SSL Corporation10	UUS0261104111802Z271104111801Z0M10	UUS10U
-SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ƒ''â°mˇN/VrWa=XÙúQoŸ|	∫'êIªT#á"úˇ∑j ∏I:ﬁ
-%≈˚‡àI‡•˝∏oÊØD?öÛ[è…A≤“˝Ò3W≠˚è¬-ÍŒ $°|©ä3Ú˚JÜ∆/˝.:°ÁÎøçÜ±tæZãE*≠vµ-∆CÃò‹å›ÿI±ÑØzû°K÷7ÅÆŒùÕ›¿!òπ√n‡9ÍìlnT.Œ(à™6÷:%â>¡˚Bb„nüIàDÑ—£yëO14—º“IZ_Im/PÄé®/Ftp©»g∏BÂqt 6KVt∫√ı¬~Yø÷ÀÁsã*‘Êü"©<qtú‡n[9NÒûÌÖ°Å3$Ilˇ°
-Jg5+∞˛®÷	Uvl¿øz?0•…øÅ|îÚ†≠Qñ`#ä« ¨ˆ£‘—b]˜X`ß¯	e&¥R5Ï˜˚÷ßπ˜É Q©%∆BÖ∆”$4qD_–œ:TÖœ4ﬁSŒ¶&‰©l≠ÄçP¯—≥◊ºwY £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
-+	0UmÃ†g\¿ÃwY◊UBÉ≤÷+0UˇÄ0	*ÜHÜ˜ Ç ≈–]ıF¢¸ÎAgÜNﬂ_Î7	dh∆=´dcñèÄÜ>π>& W9˙ù^%⁄ÍèSm`0K≈Úñ˜P⁄\Í&ùµK£ªÏ ;ò Gh⁄˚IfØüŒù/—t≥© ∂;À<†6“¿-◊jaº á›:õu>âÀ©Ö‚ë’Ã∞’ı	Tt@œ≈E¯˜¸≈W˚™bÍπˆ!
-òóO' ¨o€èß¨2ePs°ˆå¿.
-ŒÌÊl‚£sÊQ.8íÜÅgæÕúå êØiÎè(m«õÎß˜ÎÖ÷∂®£@ˆ©∑üﬁÆo§6ˆ|V¯HÎØÌA}ª}¸hÅ˚Ï™ì$/‰z#≥&`ıWxïÅ ‡qƒ&07å]ëÑ—VuBøÂ{ÿU¸Ü≠Ê¯bÍ∞›5\îøÈ«'∑‰-7Ò>w±Dài|®›¸¢πÖ>H¥£€n^G6üë0ﬂÅ?:%˙Á1º»qÇBˇö`0\˜√ä=5o
-=Áe¡}ŒH82"HA‡˚y-—3Âv	§˘u&'Ωw%∏ö¶Xyaw«∫«ûK°µµ›â∞£0fG ÈÒh#©aJÅ\”≤©e¢∏´‰I˚gö∆™ÎsœÙâ±9zX∏À´Àïˆ˚|u>«›>FÛ†ws»nˇMºÅ˙Œä[!R¡Ôß„y]…√ªP+Ê¬Ê;cpadY&t                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ˆY kºÎ§mÆœ]“N∆öb⁄ÿXŸInhå±;GV¨Íq˙ôº∂*rb z€N©‡L»v€Îçv$éÆapÏbg@‡~ã
-…˛=∆êÎˇt0ƒœ˜ùÔóÆ|ı˚î ,¨å∞-òf5">œ°ˆ÷‚ˆZeΩ9öüV«ô	n(™ùˆ˝•|xS k‚aR›Æièx{ûXY·XO#
-./Œr)ë·Ó≥xÛ$nm[êÎNÇÏS®ÙØû_¿ÁnuËXµ◊Oæ&?GUŸå∏∞b◊¨ã¢QP\éNtaËK∏ª§öq‚í‘é–SÄÁ5”9N%D˜˚Ü¥
-endstream
-endobj
-31 0 obj
-<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 30 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
-endobj
-xref
-3 1
-0000036078 00001 n 
-30 2
-0000036213 00000 n 
-0000060604 00000 n 
-trailer
-<< /Size 32 /Root 3 1 R /Prev 35399 >>
-startxref
-60800
+8478
 %%EOF
